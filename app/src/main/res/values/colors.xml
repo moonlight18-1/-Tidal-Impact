@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="abyss_night">#FF041E3A</color>
+    <color name="ocean_cyan">#FF22D3EE</color>
+    <color name="meteor_amber">#FFFB923C</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

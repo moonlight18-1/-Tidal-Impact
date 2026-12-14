@@ -1,0 +1,6 @@
+{
+  "name": "Tidal Impact",
+  "description": "Endless 2D ocean physics sandbox where meteors and heavy artillery trigger realistic craters, shockwaves, and dynamic waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Tidal Impact</string>
+    <string name="hint_controls">Tap sky to drop • Drag to aim • Two fingers to pan</string>
+    <string name="mode_fire">Fire</string>
+    <string name="mode_pan">Pan</string>
+    <string name="action_slow_mo">0.5x</string>
+    <string name="action_calm_sea">Calm</string>
+    <string name="action_hide_hud">Hide HUD</string>
+    <string name="action_show_hud">Show HUD</string>
+    <string name="weather_sunny">Sunny</string>
+    <string name="weather_sunset">Sunset</string>
+    <string name="weather_storm">Storm</string>
+    <string name="weapon_meteor">Meteor</string>
+    <string name="weapon_shower">Shower</string>
+    <string name="weapon_shell">AP Shell</string>
+    <string name="weapon_mortar">Mortar</string>
+    <string name="weapon_orbital">Orbital Rod</string>
+    <string name="telemetry_distance">POS %1$dm</string>
+    <string name="telemetry_wave_peak">PEAK %1$.1fm</string>
+</resources>
